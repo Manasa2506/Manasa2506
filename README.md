@@ -1,57 +1,103 @@
-### Hi there! I'm Manasa
----
-### 💻Tech:
-<img src='https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg' width=30 height=30/> <img src='https://github.com/devicons/devicon/blob/master/icons/css3/css3-original.svg' width=30 height=30/> <img src='https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg' width=30 height=30/> <img src='https://github.com/devicons/devicon/blob/master/icons/c/c-plain.svg' width=30 height=30/> 
-<img src='https://user-images.githubusercontent.com/25181517/192106073-90fffafe-3562-4ff9-a37e-c77a2da0ff58.png' width=30 height=30/> <img src='https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg' width=30 height=30/> <img src='https://github.com/devicons/devicon/blob/master/icons/sqlite/sqlite-original.svg' width=30 height=30/> <img src='https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original.svg' width=30 height=30/> <img src='https://github.com/devicons/devicon/blob/master/icons/jupyter/jupyter-original-wordmark.svg' width=30 height=30/> <img src='https://github.com/devicons/devicon/blob/master/icons/anaconda/anaconda-original.svg' width=30 height=30/> <img src='https://github.com/devicons/devicon/blob/master/icons/numpy/numpy-original.svg' width=30 height=30/> <img src='https://github.com/devicons/devicon/blob/master/icons/pandas/pandas-original.svg' width=30 height=30/> <img src='https://github.com/devicons/devicon/blob/master/icons/tensorflow/tensorflow-original.svg' width=30 height=30/> <img src='https://github.com/devicons/devicon/blob/master/icons/opencv/opencv-original.svg' width=30 height=30/> <img src='https://github.com/devicons/devicon/blob/master/icons/php/php-original.svg' width=30 height=30/> <img src='https://github.com/devicons/devicon/blob/master/icons/flask/flask-original.svg' width=30 height=30/> <img src='https://github.com/devicons/devicon/blob/master/icons/r/r-original.svg' width=30 height=30/> <img src='https://github.com/devicons/devicon/blob/master/icons/vscode/vscode-original.svg' width=30 height=30/> <img src='https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg' width=30 height=30/> 
+# Hi, I'm Manasa 👋
+
+### M.Sc. Business Informatics Student | SAP Transformation | AI & Digital Enablement | Data Analytics
+
+I'm pursuing an M.Sc. in Business Informatics at the **University of Mannheim, Germany**, with a background in Computer Science and over two years of professional experience at **Schneider Electric**.
+
+I've contributed to a global SAP S/4HANA transformation, working across digital adoption, process enablement, AI-assisted content creation, workflow automation and cross-functional project coordination.
+
+I'm passionate about bringing together **technology, artificial intelligence and business processes** to build practical solutions and improve the way organisations work.
 
 ---
 
-### Certifications:
+### 💼 Areas of Interest
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Coursera-0056D2?style=plastic&logo=Coursera&logoColor=white" height=30>
-  <img src="https://img.shields.io/badge/Amazon_AWS-FF9900?style=plastic&logo=amazonaws&logoColor=white" height=30>
-  <img src="https://img.shields.io/badge/Microsoft_Azure-FF9900?style=plastic&logo=Microsoftazure&logoColor=white" height=30>
-  <img src="https://img.shields.io/badge/oracle-FF9900?style=plastic&logo=Oracle&logoColor=white" height=30>
-</p>
-
----
-### :fire: My Stats :
-
-
-<img src="https://github-readme-stats.vercel.app/api?username=Manasa2506&show_icons=true&theme=radical"/>
-
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=Manasa2506&theme=dark"/></a>
-
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=Manasa2506&theme=radical"/>
+- Artificial Intelligence and AI-enabled business solutions
+- SAP Transformation and Digital Adoption
+- AI Product Management and Product Operations
+- Business Intelligence and Data Analytics
+- Process Automation and Knowledge Management
+- Technology Strategy and Digital Transformation
 
 ---
 
-### 🏆My Trophies :
+### 🛠️ Technical Skills
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=Manasa2506&theme=onestar)
+**Enterprise Technology & Digital Adoption**
 
-![](https://komarev.com/ghpvc/?username=Manasa2506)
+SAP S/4HANA · SAP Fiori · SAP Enable Now · WalkMe · SAP Signavio · Power BI · Power Automate
 
-### 📈My Contributions:
-<hr>
+**AI & Data Analytics**
 
+Python · SQL · R · Pandas · NumPy · Jupyter Notebook · Machine Learning · TensorFlow · OpenCV · Prompt Engineering
 
-![Manasa's github activity graph](https://github-readme-activity-graph.cyclic.app/graph?username=Manasa2506&bg_color=000000&color=ffffff&line=c800ff&point=ffffff&area=true&hide_border=true)
+**Programming & Development**
 
-<hr>
+Python · C · JavaScript · PHP · HTML · CSS · Flask · MySQL · SQLite
 
-<!--
-**Manasa2506/Manasa2506** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-Here are some ideas to get you started:
+**Tools & Platforms**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+GitHub · Git · Visual Studio Code · Anaconda
+
+---
+
+### 🚀 Selected Projects
+
+**1. Fraudulent Credit Card Transaction Classifier**
+
+A Python-based machine learning project that uses a Decision Tree algorithm to identify potentially fraudulent credit card transactions.
+
+**2. Job Recommendation System**
+
+A recommendation model that identifies suitable job opportunities based on an individual's profile.
+
+**3. QuickSave – Product Price Comparison**
+
+A web application that uses web scraping to compare product prices across different websites and help users find better deals.
+
+**4. Google App Rating Data Analysis**
+
+An exploratory data analysis project examining app ratings, reviews, pricing, installations and category-wise trends.
+
+**5. Library Management System**
+
+A desktop application developed using Python, Tkinter and MySQL to manage library operations.
+
+Explore more of my work in [my repositories](https://github.com/Manasa2506?tab=repositories).
+
+---
+
+### 🎓 Education
+
+**M.Sc. Business Informatics**  
+University of Mannheim, Germany  
+2026 – 2028 (Expected)
+
+**B.Tech. Computer Science and Engineering – Big Data Analytics**  
+SRM Institute of Science and Technology, India  
+CGPA: 9.31/10 | 2020 – 2024
+
+---
+
+### 📜 Certifications
+
+Continuously learning through technical courses and professional development programmes.
+
+---
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Manasa2506&show_icons=true&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Manasa2506&layout=compact&theme=radical)
+
+---
+
+### 📫 Let's Connect
+
+- **LinkedIn:** [linkedin.com/in/manasa-n-444b1b225](https://www.linkedin.com/in/manasa-n-444b1b225)
+- **GitHub:** [github.com/Manasa2506](https://github.com/Manasa2506)
+
+---
+
+*Exploring the intersection of enterprise technology, AI and business innovation.*
