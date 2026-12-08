@@ -85,13 +85,13 @@ Continuously learning through technical courses and professional development pro
 
 ---
 
-### 📊 GitHub Statistics
+### 📊 GitHub Profile
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Manasa2506&show_icons=true&theme=radical)
+[![GitHub Profile](https://img.shields.io/badge/GitHub-Manasa2506-181717?style=for-the-badge&logo=github)](https://github.com/Manasa2506)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Manasa2506&layout=compact&theme=radical)
+[![Repositories](https://img.shields.io/badge/View-Repositories-blue?style=flat-square&logo=github)](https://github.com/Manasa2506?tab=repositories)
 
----
+[![Stars](https://img.shields.io/badge/View-Starred%20Projects-yellow?style=flat-square&logo=github)](https://github.com/Manasa2506?tab=stars)
 
 ### 📫 Let's Connect
 
